@@ -21,6 +21,7 @@ Your team and your agents work from one shared record. Every project and action 
 | [**exponential-mcp**](https://github.com/exponential-im/exponential-mcp) | Connect Claude, Cursor or any MCP client to your workspace. | `npx exponential-mcp init` |
 | [**exponential-cli**](https://github.com/exponential-im/exponential-cli) | Work with Exponential from your terminal and scripts. | `npm install -g exponential-cli` |
 | [**exponential-sdk**](https://github.com/exponential-im/exponential-sdk) | Typed TypeScript client for the Exponential API. | `npm install exponential-sdk` |
+| [**skills**](https://github.com/exponential-im/skills) | Skills for teams that ship with AI agents: from an agreed plan to a merged pull request. | `npx skills@latest add exponential-im/skills` |
 
 Guides: [MCP and SDK](https://www.exponential.im/docs/developers/mcp-and-sdk) · [CLI](https://www.exponential.im/docs/developers/cli)
 
@@ -41,4 +42,4 @@ Or run the images anywhere Docker runs: `ghcr.io/exponential-im/exponential-app`
 
 ## Contribute
 
-Everything here is open source under [AGPL-3.0](https://github.com/exponential-im/exponential/blob/main/LICENSE). Read the [contributing guide](https://github.com/exponential-im/exponential/blob/main/CONTRIBUTING.md), report bugs in [Issues](https://github.com/exponential-im/exponential/issues), and ask questions in [Discussions](https://github.com/exponential-im/exponential/discussions).
+Everything here is open source under [AGPL-3.0](https://github.com/exponential-im/exponential/blob/main/LICENSE), except [skills](https://github.com/exponential-im/skills), which is MIT. Read the [contributing guide](https://github.com/exponential-im/exponential/blob/main/CONTRIBUTING.md), report bugs in [Issues](https://github.com/exponential-im/exponential/issues), and ask questions in [Discussions](https://github.com/exponential-im/exponential/discussions).
